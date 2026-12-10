@@ -1,6 +1,6 @@
 ---
 name: find-icon
-description: "Resolve a description or name to an exact Leaf icon or logo file (SVG/PNG, right colour variation) for decks, banners, Notion pages and mockups, with a visual picker when a person is choosing. Use whenever a task needs a Leaf icon, Leaf logo or tool logo file, not a description of one."
+description: "Resolve a description or name to an exact Leaf icon, Leaf logo or tool logo file (SVG/PNG, right colour) for decks, banners, Notion pages and mockups, with a visual picker when a person is choosing."
 ---
 
 # Find Icon
