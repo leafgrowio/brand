@@ -1,6 +1,6 @@
 ---
 name: leaf-design
-description: "Use before making OR editing ANY visual at Leaf: deck, slides, presentation (Claude Slides, Google Slides, PowerPoint), one-pager, poster, social card, dashboard, chart (incl. matplotlib), HTML artifact, mockup, diagram or styled document, even if branding isn't mentioned. Routes to the right surface and carries Leaf's design tokens, deck rulebook and lint, artifact kit, matplotlib kit and hard rules."
+description: "Use before making or editing ANY visual at Leaf, branding mentioned or not: deck or slides (Claude Slides, Google Slides, PowerPoint), one-pager, poster, social card, dashboard, chart (incl. matplotlib), HTML artifact, mockup, diagram, styled doc."
 ---
 
 # Leaf design
