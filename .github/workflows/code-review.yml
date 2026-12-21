@@ -1,0 +1,25 @@
+# Pull request review with Claude, from Leaf's shared workflow in
+# leafgrowio/code-review (pinned to a commit; move the pin on purpose).
+# Reviews when a pull request opens, and again on an org member's
+# "@claude review" comment. Uses this repo's AGENTS.md, and Leaf's default
+# review rules until this repo has a REVIEW.md.
+# How it works and how to update: https://github.com/leafgrowio/code-review
+name: Code review
+
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: read
+  id-token: write
+
+jobs:
+  review:
+    uses: leafgrowio/code-review/.github/workflows/review.yml@5413e5c292a9988b107622b6f063327f5113101c # main, 2026-12-21
+    secrets:
+      ANTHROPIC_API_KEY: ${{ secrets.CODE_REVIEW_ANTHROPIC_API_KEY }}
