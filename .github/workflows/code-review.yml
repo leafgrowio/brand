@@ -16,10 +16,9 @@ permissions:
   contents: read
   pull-requests: write
   issues: read
-  id-token: write
 
 jobs:
   review:
-    uses: leafgrowio/code-review/.github/workflows/review.yml@5413e5c292a9988b107622b6f063327f5113101c # main, 2026-12-21
+    uses: leafgrowio/code-review/.github/workflows/review.yml@ddc828bd088b6c475ff3301dd20d254426340229 # no id-token, 2026-12-21
     secrets:
       ANTHROPIC_API_KEY: ${{ secrets.CODE_REVIEW_ANTHROPIC_API_KEY }}
